@@ -1,0 +1,49 @@
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Card Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="app-container">
+      <h1 class="app-title">Flash Card Quiz App</h1>
+
+      <button id="flashcard" class="quiz-card" type="button" aria-label="Show answer">
+        <span id="quiz-front" class="quiz-card-face"></span>
+        <span id="quiz-back" class="quiz-card-face quiz-card-back"></span>
+      </button>
+
+      <section aria-labelledby="manage-heading">
+        <h1 id="manage-heading">Manage Cards</h1>
+        <button id="delete-btn" class="action-button" type="button">Delete</button>
+      </section>
+
+      <hr>
+
+      <section aria-labelledby="cards-heading">
+        <h2 id="cards-heading">All Cards</h2>
+        <div id="flashcards" aria-live="polite"></div>
+      </section>
+
+      <hr>
+
+      <section aria-labelledby="add-heading">
+        <h2 id="add-heading">Add a New Card</h2>
+        <form id="entry-form">
+          <label for="front-text">Front:</label>
+          <textarea id="front-text"></textarea>
+
+          <label for="back-text">Back:</label>
+          <textarea id="back-text"></textarea>
+
+          <button class="action-button" type="submit">Save New Flashcard</button>
+        </form>
+      </section>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
