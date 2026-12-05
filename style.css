@@ -1,0 +1,208 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #1b1d24;
+  color: #dedfe2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-container {
+  width: min(1300px, calc(100% - 64px));
+  min-height: 80vh;
+  margin: 32px auto;
+  padding: 64px 80px;
+  border: 1px solid #454951;
+  border-radius: 40px;
+  background-color: #2b3039;
+}
+
+.app-title {
+  margin: 48px 0;
+  font-size: 3rem;
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin: 0 0 40px;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin-bottom: 36px;
+  font-size: 2rem;
+}
+
+hr {
+  margin: 64px 0;
+  border: 0;
+  border-top: 1px solid #484d56;
+}
+
+.quiz-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 500px;
+  margin-bottom: 96px;
+  padding: 32px;
+  border: 2px solid #484d56;
+  border-radius: 24px;
+  background-color: #1b1d24;
+  color: #dedfe2;
+  cursor: pointer;
+  font: inherit;
+  font-size: 4rem;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.quiz-card.flipped {
+  transform: rotateY(180deg);
+}
+
+.quiz-card:disabled {
+  cursor: default;
+}
+
+.quiz-card-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  border-radius: 22px;
+  backface-visibility: hidden;
+}
+
+.quiz-card-back {
+  transform: rotateY(180deg);
+}
+
+.action-button,
+.flashcard {
+  display: flex;
+  width: 100%;
+  min-height: 88px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 16px;
+  color: #fff;
+  font: inherit;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+
+
+.action-button {
+  background-color: #0ba8f1;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background-color: #0798dc;
+}
+
+#flashcards {
+  display: grid;
+  gap: 48px;
+}
+
+.flashcard {
+  position: relative;
+  padding: 0 24px;
+  background-color: #078cca;
+  cursor: pointer;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0 24px;
+  border-radius: 16px;
+  backface-visibility: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+form {
+  display: grid;
+  gap: 24px;
+}
+
+label {
+  margin-bottom: -12px;
+  color: #a7a9ad;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 16px;
+  border: 2px solid #484d56;
+  border-radius: 16px;
+  background-color: #1b1d24;
+  color: #dedfe2;
+  font: inherit;
+  resize: vertical;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    width: calc(100% - 24px);
+    padding: 32px 24px;
+    border-radius: 24px;
+  }
+
+  .app-title {
+    margin: 32px 0;
+    font-size: 2.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .action-button,
+  .flashcard {
+    min-height: 72px;
+    font-size: 1.35rem;
+  }
+
+  .quiz-card {
+    height: 320px;
+    margin-bottom: 64px;
+    font-size: 2rem;
+  }
+}
